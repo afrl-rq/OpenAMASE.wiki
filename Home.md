@@ -22,28 +22,28 @@ AMASE is also a toolkit from which many applications are built.  The AMASE toolk
 
 ## Modeling Capabilities
 The AMASE simulation provides a set of models and capabilities to simulate single or multi-aircraft operations.  Some of these capabilities are listed below.
-*	Aircraft dynamics and control
-**	5-DOF (coordinated turning) flight dynamics
-***	Guaranteed performance at a set of design points.
-**	Basic UAV autopilot
-***	Coordinated turns
-***	Altitude Hold
-***	Heading Hold
-***	Vertical Speed Hold
-***	Speed hold (auto-throttle)
-***	Autopilot compensation to maintain track in wind
-**	Loiter control
-***	Figure-Eight
-***	Orbit (circular)
-***	Racetrack
-**	Waypoint following (Handles turn-past, turn-short, and return-to-route turn types)
-*	Steady-state wind fields
-*	Sensor modeling and control
-**	Gimbaled and fixed sensors
-**	Footprint analysis for target detection
-**	Line-of-sight calculation for obscuration of sensors by terrain
-*	Target movement
-*	Network server to connect interactive clients
+* Aircraft dynamics and control
+   * 5-DOF (coordinated turning) flight dynamics
+        * Guaranteed performance at a set of design points.
+   * Basic UAV autopilot
+        * Coordinated turns
+        * Altitude Hold
+        * Heading Hold
+        * Vertical Speed Hold
+        * Speed hold (auto-throttle)
+        * Autopilot compensation to maintain track in wind
+    * Loiter control
+        * Figure-Eight
+        * Orbit (circular)
+        * Racetrack
+    * Waypoint following (Handles turn-past, turn-short, and return-to-route turn types)
+* Steady-state wind fields
+* Sensor modeling and control
+    * Gimbaled and fixed sensors
+    * Footprint analysis for target detection
+    * Line-of-sight calculation for obscuration of sensors by terrain
+* Target movement
+* Network server to connect interactive clients
 
 
 
