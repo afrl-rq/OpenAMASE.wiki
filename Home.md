@@ -17,8 +17,7 @@ AMASE uses the LMCP communication system with the CMASI message set to enable mo
 AMASE is also a toolkit from which many applications are built.  The AMASE toolkit builds on a set of basic plugins and utilities to provide an application framework, data management, and user interfaces. 
 
 
-> Please note that AMASE is under constant development.  Different versions of AMASE are in use by several organizations. > As such, the documentation may not match exactly with the reader’s version of AMASE.  Please report discrepancies to 
-> [[Contact Info]].
+> Please note that AMASE is under constant development.  Different versions of AMASE are in use by several organizations. > As such, the documentation may not match exactly with the reader’s version of AMASE. 
 
 
 ## Modeling Capabilities
