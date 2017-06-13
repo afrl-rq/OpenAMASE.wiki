@@ -1,4 +1,4 @@
-<div align="center"><img src='images/amaselogo.png' /></div>
+![AMASE Splash](OpenAMASE/OpenAMASE/data/amase_splash.png)
 
 # Welcome to AMASE
 
