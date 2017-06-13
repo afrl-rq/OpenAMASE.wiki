@@ -1,4 +1,4 @@
-![AMASE Splash](OpenAMASE/OpenAMASE/data/amase_splash.png)
+![AMASE Splash](https://github.com/afrl-rq/OpenAMASE/raw/master/OpenAMASE/data/amase_splash.png)
 
 # Welcome to AMASE
 
