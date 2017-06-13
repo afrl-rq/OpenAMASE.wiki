@@ -24,7 +24,7 @@ AMASE is also a toolkit from which many applications are built.  The AMASE toolk
 The AMASE simulation provides a set of models and capabilities to simulate single or multi-aircraft operations.  Some of these capabilities are listed below.
 * Aircraft dynamics and control
    * 5-DOF (coordinated turning) flight dynamics
-        * Guaranteed performance at a set of design points.
+   * Guaranteed performance at a set of design points.
    * Basic UAV autopilot
         * Coordinated turns
         * Altitude Hold
