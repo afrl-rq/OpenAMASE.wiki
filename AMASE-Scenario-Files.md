@@ -52,7 +52,7 @@ Note that scenario events must be time-ordered to be properly dispatched.  For i
       <DesiredWavelengthBands>
         <WavelengthBand>EO</WavelengthBand>
       </DesiredWavelengthBands>
-      <DwellTime>9223372036854775807</DwellTime>
+      <DwellTime>4</DwellTime>
       <GroundSampleDistance>0.5</GroundSampleDistance>
       <TaskID>1</TaskID>
       <Label/>
