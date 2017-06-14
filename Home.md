@@ -1,4 +1,4 @@
-![AMASE Logo](resources/amaselogo.png)
+![AMASE Logo](https://github.com/afrl-rq/OpenAMASE.wiki.git/resources/amaselogo.png)
 
 # Welcome to AMASE
 
