@@ -10,9 +10,19 @@ AMASE loads scenarios from files in the XML format.  XML is a human and machine 
 
 AMASE scenario files typically follow the structure shown below.
 
-<div align="center">
-<img src='images/scenario_file_example.png' />
-</div>
+```xml
+<AMASE>
+  <ScenarioData>
+    <SimulationView LongExtent="0.05" Latitude="1.5119" Longitude="-132.525"/>
+    <ScenarioName>Test Scenario</ScenarioName>
+    <Date>24/04/2008:00:00:00</Date>
+    <ScenarioDuration>600</ScenarioDuration>
+  </ScenarioData>
+  <ScenarioEventList>
+  <!-- LMCP serialized events go here -->
+  </ScenarioEventList>
+<AMASE>
+```
  
 
 Scenario files should start with the top-level name “AMASE”. The two major sections of a scenario file are the ScenarioData and ScenarioEventList, as shown in the figure.  Other sections can be included in a scenario file.  See later sections of this document for a discussion of custom sections in scenario files.
