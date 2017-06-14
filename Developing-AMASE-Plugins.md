@@ -28,4 +28,4 @@ The AMASE development kit is documented throughout using the javadoc tool.  The 
 
 ## Core Application Tools
 
-AMASE Core tools are designed to be standalone components.  Developers can uses the Core source to develop any Java application.  The application structure and utilities available to developers through the AMASE core package can significantly reduce the time required to develop an application.  The AMASE application infrastructure, event management, and window management can be leveraged to create a simple plugin-based application very rapidly, as is shown in the [[SimpleExampleApp|Simple Example Application]].
+AMASE Core tools are designed to be standalone components.  Developers can uses the Core source to develop any Java application.  The application structure and utilities available to developers through the AMASE core package can significantly reduce the time required to develop an application.  The AMASE application infrastructure, event management, and window management can be leveraged to create a simple plugin-based application very rapidly, as is shown in the [[Simple Example Application]].
