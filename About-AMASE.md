@@ -1,7 +1,7 @@
+![AMASE Logo](resources/amaselogo.png)
+
 # About AMASE
 ## Full UAV Mission-Level Simulation
-
-![AMASE Logo](resources/amaselogo.png)
 
 AMASE is a simulation toolset for the analysis and demonstration of aircraft automation and autonomy.  AMASE includes the necessary components to create scenarios, simulate aircraft with basic EO/IR cameras, and interact with control algorithms to command aircraft in a scenario. Graphical user interfaces allow AMASE users to evaluate the actions of one or more aircraft at runtime, and the data output feature saves scenario data for post-processing. An integrated network server allows clients to connect to AMASE and send/receive data. AMASE includes three main programs: the simulation, a data playback tool, and a scenario setup tool. 
 
