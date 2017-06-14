@@ -17,7 +17,7 @@ AMASE applications consist of a set of plugins designated through a configuratio
 
 The simplest AMASE application is shown below.  This tutorial will explain elements of an AMASE application through this example. 
 
-![Sample Application Window][resources/sample_app.png]
+![Sample Application Window](resources/sample_app.png)
 
 This application has a small set of plugins to enable loading scenarios and displaying information to the user.  The application can be run using the SampleApp batch file in the examples folder of the run folder in the AMASE development kit. To run this application on the command line, one can also execute the following command (assuming the current directory is the AMASE development kit root folder):
 
