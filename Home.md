@@ -1,4 +1,4 @@
-![AMASE Logo](/resources/amaselogo1.png)
+![AMASE Logo](/resources/sample_app.png)
 
 # Welcome to AMASE
 
