@@ -6,6 +6,7 @@ The development of UAV command and control technologies can be aided greatly thr
 
 - [[About AMASE]]
 - [[AMASE Scenario Files]]
+- [[Developing AMASE Plugins]]
 
 
 
