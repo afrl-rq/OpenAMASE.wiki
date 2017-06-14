@@ -12,11 +12,12 @@ AMASE is delivered as a development kit.  End users can access all of the source
 
 
 ## AMASE Development Kit Source Structure
- *Folder*	| *Description*
-Core	        | Support classes and utilities for use in AMASE-based applications
-Amase	        | AMASE models and related code to support CMASI objects
-Setup Tool	| Classes used to build the AMASE setup tool application
-example	        | Example AMASE plugins and support code
+| Folder	| Description |
+|-------------- |-------------|
+| Core	        | Support classes and utilities for use in AMASE-based applications |
+| Amase	        | AMASE models and related code to support CMASI objects |
+| Setup Tool	| Classes used to build the AMASE setup tool application |
+| example	| Example AMASE plugins and support code |
 
 
 
