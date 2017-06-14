@@ -35,9 +35,33 @@ The heart of an AMASE scenario is the ScenarioEventList.  This section includes 
 Scenario events are XML representations of LMCP data objects.  LMCP is the native data language used by AMASE to send and receive events throughout the application and externally connected clients.  LMCP data objects can be serialized into XML according to the LMCP standard.  (See the LMCP Guide for more information on serializing LMCP objects as XML.)  AMASE uses the LMCP XML protocol as a basis for encoding events in AMASE scenario files.  AMASE deserializes these events at runtime and dispatches them to the simulation.  The figure below shows an example of a scenario event.  In this case, an AreaSearchTask (part of the CMASI message set) has been declared.  AMASE follows the LMCP XML definition to describe all of the fields of the object.  Additionally, a “Time” attribute is included to tell AMASE when to dispatch the event, in simulation time.  In this case, the event is dispatched at scenario load time (or 0.0 seconds).  If it were non-zero, the event would be dispatched by the simulation at the prescribed time.  
 Note that scenario events must be time-ordered to be properly dispatched.  For instance, if an event with a time of 10 seconds is listed later in the event list than an event with a time tag of 20 seconds, both events will be dispatched 20 seconds into the simulation.  An event that does not include a time attribute is assumed to have the same time value as the preceding event.
 
-<div align="center">
-<img src='images/event_example.png' />
-</div>
+```xml
+   <AreaSearchTask Time="0" Series="CMASI">
+      <SearchArea>
+        <Polygon Series="CMASI">
+          <BoundaryPoints>
+            <Location3D Series="CMASI">
+              <Latitude>1.0</Latitude>
+              <Longitude>-10.0</Longitude>
+            </Location3D>
+            <!-- More boundary points -->
+          </BoundaryPoints>
+        </Polygon>
+      </SearchArea>
+      <ViewAngleList/>
+      <DesiredWavelengthBands>
+        <WavelengthBand>EO</WavelengthBand>
+      </DesiredWavelengthBands>
+      <DwellTime>9223372036854775807</DwellTime>
+      <GroundSampleDistance>0.5</GroundSampleDistance>
+      <TaskID>1</TaskID>
+      <Label/>
+      <RevisitRate>0.0</RevisitRate>
+      <Parameters/>
+      <Priority>0</Priority>
+      <Required>true</Required>
+    </AreaSearchTask>
+```
 
 ## Working with the LMCP protocol
 
